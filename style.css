@@ -1,0 +1,288 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    background: bisque;
+}
+
+.hero {
+    min-height: 100vh;
+    background: url(https://png.pngtree.com/background/20230401/original/pngtree-wedding-romantic-pink-background-picture-image_2249455.jpg)
+        center / cover no-repeat;
+    color: white;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 20px;
+}
+
+.kepada {
+    font-size: 14px;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin: 10px 0;
+}
+
+.subtitle {
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    background: white;
+    color: #000;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 25px;
+    font-size: 14px;
+    display: inline-block;
+}
+
+.section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.section h2 {
+    color: #ff4f9a;
+    margin-bottom: 15px;
+}
+
+.text {
+    max-width: 600px;
+    margin: 0 auto 20px;
+    font-size: 14px;
+}
+
+.mempelai {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.box {
+    border: 1px solid #ddd;
+    padding: 15px;
+    width: 220px;
+    border-radius: 10px;
+    text-align: center;
+    background: #fff;
+}
+
+.box img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #e6b0aa;
+    margin-bottom: 10px;
+}
+
+.cards,
+.card,
+.info-box {
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 15px auto;
+    max-width: 600px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.card.center {
+    text-align: center;
+}
+
+.info-box.full {
+    border-left: 6px solid #c59d5f;
+}
+
+h2 {
+    margin-top: 15px;
+    font-size: 20px;
+    color: #333;
+    text-align: center;
+}
+
+h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #222;
+}
+
+p {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 6px;
+}
+
+.alamat {
+    font-weight: bold;
+    margin-top: 20px;
+    color: #333;
+}
+
+.daftar-undangan {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.daftar-undangan h2 {
+    color: #e6b0aa;
+    margin-bottom: 10px;
+}
+
+.daftar-undangan .desc {
+    font-size: 14px;
+    margin-bottom: 30px;
+    color: #000;
+}
+
+.undangan-wrapper {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    max-width: 800px;
+    margin: auto;
+}
+
+.undangan-card {
+    background: rgba(255, 255, 255, 0.8);
+    border: 1px solid #e6b0aa;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+.undangan-card h4 {
+    margin-bottom: 5px;
+    color: palevioletred;
+}
+
+.undangan-card p {
+    font-size: 13px;
+    color: #000;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+.undangan-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.undangan-table th,
+.undangan-table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+}
+
+.undangan-table th {
+    background-color: #f5f5f5;
+}
+
+.keluarga-wrapper {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.keluarga-box {
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+}
+
+.keluarga-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.anggota img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.anggota p {
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+.petals {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 999;
+}
+
+.petals span {
+    position: absolute;
+    top: -10%;
+    font-size: 24px;
+    animation: fall linear infinite;
+    opacity: 0.8;
+}
+
+.petals span:nth-child(1) { left: 10%; animation-duration: 8s; }
+.petals span:nth-child(2) { left: 20%; animation-duration: 10s; }
+.petals span:nth-child(3) { left: 30%; animation-duration: 9s; }
+.petals span:nth-child(4) { left: 40%; animation-duration: 11s; }
+.petals span:nth-child(5) { left: 50%; animation-duration: 7s; }
+.petals span:nth-child(6) { left: 60%; animation-duration: 10s; }
+.petals span:nth-child(7) { left: 70%; animation-duration: 9s; }
+.petals span:nth-child(8) { left: 80%; animation-duration: 12s; }
+.petals span:nth-child(9) { left: 90%; animation-duration: 8s; }
+
+@keyframes fall {
+    from {
+        transform: translateY(-10%) rotate(0deg);
+    }
+    to {
+        transform: translateY(110vh) rotate(360deg);
+    }
+}
+
+footer {
+    background: #000;
+    color: #ccc;
+    text-align: center;
+    padding: 15px;
+    font-size: 13px;
+}
+
+.ayat {
+    font-style: italic;
+}
+
+audio {
+    width: 90%;
+    margin-top: 15px;
+}
+
+@media (max-width: 600px) {
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .box,
+    .card {
+        width: 100%;
+    }
+}
